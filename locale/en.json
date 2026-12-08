@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sidebar pin persistence",
+    "description": "Save left sidebar pin and unpin choices locally and restore them after page reloads and DSH restarts. Uses the existing controls without adding UI. Previously lost choices must be set again once. Compatible with DSH 0.2.2-rc.5."
+  }
+}

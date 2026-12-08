@@ -1,0 +1,64 @@
+{
+  "name": "dsh-sidebar-pins",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Persist DeepSeek Harness left sidebar pin choices across reloads and restarts.",
+  "license": "MIT",
+  "author": "Simon404Error",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Simon404Error/dsh-sidebar-pins.git"
+  },
+  "homepage": "https://github.com/Simon404Error/dsh-sidebar-pins#readme",
+  "bugs": {
+    "url": "https://github.com/Simon404Error/dsh-sidebar-pins/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh-plugins",
+    "dsh",
+    "deepseek-harness",
+    "sidebar",
+    "persistence"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": "0.2.2-rc.5"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "persistence.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "【文件说明】.txt"
+  ],
+  "scripts": {
+    "test": "node scripts/test.cjs",
+    "check:registry": "node scripts/check-dsh-registry.cjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

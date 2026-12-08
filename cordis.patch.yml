@@ -1,0 +1,4 @@
+- insert:
+    - id: sidebar-pins
+      name: 'dsh-sidebar-pins'
+      config: {}

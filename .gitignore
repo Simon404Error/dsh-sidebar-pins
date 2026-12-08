@@ -1,0 +1,10 @@
+node_modules/
+state/
+coverage/
+*.tgz
+*.zip
+*.tmp
+*.log
+.env
+.env.*
+.DS_Store
